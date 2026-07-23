@@ -15,6 +15,7 @@ A modern and responsive **Weather App** built with **React + Vite** that provide
 
 - 🌍 Search weather by city name
 - ☁️ Dynamic weather icons
+- 🌡️ Current Temperature
 - 💧 Humidity information
 - 💨 Wind speed
 - 📱 Fully Responsive Design
